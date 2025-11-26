@@ -1,0 +1,4 @@
+@CAD.Api_HostAddress = http://localhost:5234
+
+GET {{CAD.Api_HostAddress}}/weatherforecast/
+Accept: application/json
